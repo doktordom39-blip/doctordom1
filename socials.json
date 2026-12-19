@@ -1,20 +1,14 @@
 [
     {
-        "icon": "💬",
-        "name": "Группа ВКонтакте",
-        "description": "Фото работ, отзывы, акции",
-        "url": "https://vk.com/ВАША_ГРУППА"
+        "icon": "📢",
+        "name": "MAX-канал с работами",
+        "description": "Видео со стройплощадок, фото готовых объектов, свежие новости",
+        "url": "https://max.ru/join/RM5PuvfZ51IhKLXDQPP1ygqZ3Ktx_-Sij6jlJnEn2Hk"
     },
     {
-        "icon": "✈️",
-        "name": "Telegram-канал",
-        "description": "Видео со стройплощадок, новости",
-        "url": "https://t.me/ВАШ_КАНАЛ"
-    },
-    {
-        "icon": "📱",
-        "name": "MAX (VK Мессенджер)",
-        "description": "Написать мастеру напрямую",
+        "icon": "💙",
+        "name": "Написать в ВК",
+        "description": "Напрямую мастеру — ответим в течение 15 минут",
         "url": "https://vk.me/aleks8702"
     },
     {
